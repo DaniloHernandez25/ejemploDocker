@@ -1,0 +1,13 @@
+# Root .gitignore
+# Node (server)
+server/node_modules/
+server/npm-debug.log*
+server/.env
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
